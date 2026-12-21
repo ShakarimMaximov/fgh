@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Индустрия 4.0 во Вьетнаме — VinFast, Vinamilk и применимость в Казахстане</title>
+  <meta name="description" content="Исследовательский интерактивный портал: история создания Индустрии 4.0 во Вьетнаме, кейсы умных заводов VinFast и Vinamilk и дорожная карта адаптации для промышленности Казахстана (Allur, молочный сектор)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Reading Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Main Navigation">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>INDUSTRY 4.0</span>
+        <span class="brand-corridor">// VN → KZ</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#research" data-i18n="nav_research">Методология</a></li>
+        <li><a href="#history" data-i18n="nav_history">История 1.0–4.0</a></li>
+        <li><a href="#vietnam50" data-i18n="nav_vn50">Вьетнам 5.0</a></li>
+        <li><a href="#gdp" data-i18n="nav_gdp">Цифровой ВВП</a></li>
+        <li><a href="#cases" data-i18n="nav_cases">Кейсы</a></li>
+        <li><a href="#kazakhstan" data-i18n="nav_kz">Казахстан</a></li>
+        <li><a href="#simulator" data-i18n="nav_sim">Симулятор</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="defense-btn" id="openDefenseModal" type="button" data-i18n="nav_defense">
+          Тезисы защиты
+        </button>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button class="lang-btn active" data-lang="ru" type="button">RU</button>
+          <button class="lang-btn" data-lang="en" type="button">EN</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ====================================================================
+         1. HERO SECTION
+         ==================================================================== -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow-row">
+              <span class="badge-pill" data-i18n="hero_badge_1">Индустриальное исследование</span>
+              <span class="badge-pill accent" data-i18n="hero_badge_2">Вьетнам → Казахстан</span>
+            </div>
+
+            <h1 class="hero-title" data-i18n-html="hero_title">
+              Индустрия 4.0 во Вьетнаме: <span class="highlight">от сборочного цеха к умным заводам</span>
+            </h1>
+
+            <div class="hero-rule"></div>
+
+            <p class="hero-lead" data-i18n="hero_lead">
+              Глубокий разбор государственной стратегии цифровой трансформации Вьетнама, флагманских предприятий VinFast и Vinamilk, а также реалистичной модели трансфера технологий для автопрома (Allur) и молочной отрасли Казахстана.
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="#history" class="btn-primary" data-i18n="hero_cta_history">
+                История: от 1.0 до 5.0 ↓
+              </a>
+              <a href="#simulator" class="btn-secondary" data-i18n="hero_cta_sim">
+                Открыть симулятор для РК
+              </a>
+            </div>
+
+            <div class="author-strip">
+              <div class="author-avatar">MS</div>
+              <div class="author-meta">
+                <strong data-i18n="author_name">Максимов Шакарим (Maximov Shakarim)</strong>
+                <span data-i18n="author_group">Группа ST-2402 • Сравнительный анализ промышленной модернизации</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual-frame">
+            <img src="assets/hero-vietnam.jpg" alt="Инженерный центр управления и современный индустриальный технопарк во Вьетнаме на фоне Хошимина" />
+            <div class="telemetry-overlay">
+              <div>
+                <div class="telemetry-coords">10.7952° N, 106.7218° E // HCMC — HAI PHONG — BINH DUONG</div>
+                <div class="telemetry-caption" data-i18n="hero_img_caption">Национальный переход от трудоёмкой сборки к киберфизическим производствам</div>
+              </div>
+              <span class="telemetry-tag">POLICY + FDI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Key Headline Counters -->
+        <div class="kpi-ribbon">
+          <div class="kpi-card">
+            <div class="kpi-num"><span class="counter" data-target="1200">1200</span><span>+</span></div>
+            <div class="kpi-label" data-i18n="kpi_1">Промышленных роботов ABB в кузовном и сварочном цехах VinFast (Хайфон)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-num"><span class="counter" data-target="21">21</span> <span data-i18n="kpi_2_unit">мес.</span></div>
+            <div class="kpi-label" data-i18n="kpi_2">Мировой рекорд возведения автозавода с нуля благодаря цифровому двойнику Siemens</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-num"><span class="counter" data-target="5">5</span><span data-i18n="kpi_3_unit">М / день</span></div>
+            <div class="kpi-label" data-i18n="kpi_3">Упаковок молока в сутки при 95% автоматизации контроля на мега-заводе Vinamilk</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-num rust"><span class="counter" data-target="30">30</span><span>%</span></div>
+            <div class="kpi-label" data-i18n="kpi_4">Целевая доля цифровой экономики в ВВП Вьетнама к 2030 году (Резолюции № 52 и № 57)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. RESEARCH DESIGN & QUESTION (SLIDE 2)
+         ==================================================================== -->
+    <section class="section" id="research">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker" data-i18n="res_kicker">Дизайн исследования</div>
+          <h2 class="section-title" data-i18n="res_title">Исследовательский вопрос и логика выбора кейсов</h2>
+          <p class="section-subtitle" data-i18n="res_subtitle">
+            Вместо абстрактных обзоров исследование сопоставляет реальные производственные архитектуры Вьетнама с конкретными отраслевыми условиями и задачами модернизации промышленности Казахстана.
+          </p>
+        </div>
+
+        <div class="research-grid">
+          <div class="rq-card">
+            <div>
+              <div class="rq-tag" data-i18n="rq_label">Ключевой вопрос исследования</div>
+              <p class="rq-question" data-i18n="rq_text">
+                «Как Вьетнам внедрил технологии Индустрии 4.0 на предприятиях VinFast и Vinamilk, и какие из этих практик способны эффективно работать в Казахстане?»
+              </p>
+            </div>
+
+            <div class="rq-corridor-diagram">
+              <div class="corridor-node">
+                <strong>VIETNAM (VN)</strong>
+                <span data-i18n="corridor_vn">VinFast • Vinamilk</span>
+              </div>
+              <div class="corridor-arrow">═══►</div>
+              <div class="corridor-node">
+                <strong data-i18n="corridor_filter_title">ФИЛЬТР АДАПТАЦИИ</strong>
+                <span data-i18n="corridor_filter_sub">Масштаб рынка • CAPEX • ERP</span>
+              </div>
+              <div class="corridor-arrow">═══►</div>
+              <div class="corridor-node">
+                <strong>KAZAKHSTAN (KZ)</strong>
+                <span data-i18n="corridor_kz">Allur • Молочный сектор</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pillars-stack">
+            <article class="pillar-card">
+              <div class="pillar-index">01</div>
+              <div class="pillar-body">
+                <h3 data-i18n="pillar_1_title">Почему Вьетнам</h3>
+                <p data-i18n="pillar_1_desc">
+                  Одна из самых быстрорастущих индустриальных экономик Азии с последовательной вертикалью государственных цифровых программ — от налоговых преференций и 5G до специальных экономических зон.
+                </p>
+              </div>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-index">02</div>
+              <div class="pillar-body">
+                <h3 data-i18n="pillar_2_title">Почему именно два кейса</h3>
+                <p data-i18n="pillar_2_desc">
+                  Автомобилестроение (VinFast) и переработка молока (Vinamilk) зеркально отражают приоритеты несырьевой индустриализации Казахстана: машиностроение (Allur) и агропромышленную продовольственную безопасность.
+                </p>
+              </div>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-index">03</div>
+              <div class="pillar-body">
+                <h3 data-i18n="pillar_3_title">Многоуровневая база источников</h3>
+                <p data-i18n="pillar_3_desc">
+                  Сочетание государственных программ цифровой трансформации (Decision 749, Resolution 57), университетских исследований (FTU, 2023) и технических кейсов мировых поставщиков автоматизации (ABB, Siemens, Tetra Pak).
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. HISTORY OF INDUSTRY 1.0 -> 4.0 (FOUR INDUSTRIAL REVOLUTIONS)
+         ==================================================================== -->
+    <section class="section section-alt" id="history">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker" data-i18n="hist_kicker">Четыре промышленные революции</div>
+          <h2 class="section-title" data-i18n="hist_title">От пара до киберфизики: история Индустрии 1.0 → 4.0</h2>
+          <p class="section-subtitle" data-i18n="hist_subtitle">
+            Каждая революция меняла источник энергии, способ производства и роль человека. Выберите эпоху на шкале и посмотрите, что в это время происходило во Вьетнаме.
+          </p>
+        </div>
+
+        <div class="era-track" id="eraTrack" role="tablist" aria-label="Industrial eras">
+          <!-- Rendered by app.js -->
+        </div>
+
+        <div class="era-stage" id="eraStage" aria-live="polite">
+          <!-- Rendered by app.js -->
+        </div>
+
+        <div class="era-matrix-card">
+          <div class="era-matrix-head">
+            <h3 data-i18n="matrix_title">Эволюция в одной таблице</h3>
+            <span class="era-matrix-note" data-i18n="matrix_note">5.0 — прогноз</span>
+          </div>
+          <div class="era-matrix-scroll">
+            <table class="era-matrix" id="eraMatrix"></table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3b. VIETNAM INDUSTRY 5.0 — OUR VISION
+         ==================================================================== -->
+    <section class="section vn50" id="vietnam50">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker" data-i18n="vn50_kicker">Наша версия будущего</div>
+          <h2 class="section-title" data-i18n-html="vn50_title">Индустрия 5.0 во Вьетнаме: <span class="vn50-accent">человек, природа и машина — одна команда</span></h2>
+          <p class="section-subtitle" data-i18n="vn50_subtitle">
+            Если 4.0 ставит в центр технологии, то 5.0 возвращает в центр человека. Еврокомиссия в 2021 году описала Индустрию 5.0 тремя словами: человекоцентричная, устойчивая, жизнестойкая. Япония ещё в 2016 году объявила курс на «Общество 5.0». Ниже — наш сценарий того, как это может выглядеть во Вьетнаме к 2040-м годам.
+          </p>
+          <span class="vn50-disclaimer" data-i18n="vn50_disclaimer">Концепт-сценарий автора · не официальный прогноз</span>
+        </div>
+
+        <!-- Main concept image with interactive hotspots -->
+        <figure class="vn50-hero">
+          <div class="vn50-hero-media" id="vn50Hotspots">
+            <img src="assets/vn50-factory.jpg" alt="Концепт: человекоцентричный зелёный завод во Вьетнаме, 2040 год" />
+            <!-- Hotspots rendered by app.js -->
+          </div>
+          <figcaption class="vn50-hero-caption">
+            <span class="vn50-year">2040</span>
+            <span data-i18n="vn50_img_caption">Концепт: «зелёный» завод электроники на севере Вьетнама. Нажмите на точки, чтобы узнать детали.</span>
+          </figcaption>
+          <div class="hotspot-info" id="hotspotInfo" aria-live="polite"></div>
+        </figure>
+
+        <!-- Quote -->
+        <blockquote class="vn50-quote">
+          <p data-i18n-html="vn50_quote">4.0 спрашивает: <em>«Как сделать быстрее и умнее?»</em><br />5.0 спрашивает: <em>«Зачем — и для кого?»</em></p>
+        </blockquote>
+
+        <!-- Three principles -->
+        <div class="vn50-principles">
+          <article class="principle-card">
+            <div class="principle-top"><span class="principle-num">01</span><span class="principle-tag">HUMAN-CENTRIC</span></div>
+            <h3 data-i18n="pr1_title">Человекоцентричность</h3>
+            <p data-i18n="pr1_desc">Роботы не заменяют людей, а забирают тяжёлую и опасную работу. Техник с AR-очками и ИИ-ассистентом управляет коботами, а завод подстраивается под человека: эргономика, безопасность, обучение прямо на рабочем месте.</p>
+            <div class="principle-vn"><strong data-i18n="pr_vn_label">Во Вьетнаме</strong><span data-i18n="pr1_vn">Молодое население (средний возраст ≈ 33 года) — шанс перейти от дешёвого труда к высококвалифицированному.</span></div>
+          </article>
+          <article class="principle-card">
+            <div class="principle-top"><span class="principle-num">02</span><span class="principle-tag">SUSTAINABLE</span></div>
+            <h3 data-i18n="pr2_title">Устойчивость</h3>
+            <p data-i18n="pr2_desc">Заводы на солнечной и офшорной ветровой энергии, замкнутый цикл воды, переработка аккумуляторов электромобилей и упаковки. Углеродный след считается так же точно, как себестоимость.</p>
+            <div class="principle-vn"><strong data-i18n="pr_vn_label">Во Вьетнаме</strong><span data-i18n="pr2_vn">Страна обязалась выйти на нулевые нетто-выбросы к 2050 году (COP26), а европейский углеродный механизм CBAM делает «зелёное» производство условием экспорта.</span></div>
+          </article>
+          <article class="principle-card">
+            <div class="principle-top"><span class="principle-num">03</span><span class="principle-tag">RESILIENT</span></div>
+            <h3 data-i18n="pr3_title">Жизнестойкость</h3>
+            <p data-i18n="pr3_desc">Распределённые цепочки поставок, локальные микрозаводы и ИИ-прогнозирование рисков — от пандемий до тайфунов. Производство не останавливается, когда ломается одно звено.</p>
+            <div class="principle-vn"><strong data-i18n="pr_vn_label">Во Вьетнаме</strong><span data-i18n="pr3_vn">Стратегия «Китай + 1» и собственная полупроводниковая отрасль: программа подготовки 50 000 инженеров микроэлектроники к 2030 году.</span></div>
+          </article>
+        </div>
+
+        <!-- Mekong Delta block -->
+        <div class="vn50-split">
+          <div class="vn50-split-media">
+            <img src="assets/vn50-mekong.jpg" alt="Концепт: агротех будущего в дельте Меконга" />
+            <span class="img-chip vn50-chip">Đồng bằng sông Cửu Long · 2040</span>
+          </div>
+          <div class="vn50-split-copy">
+            <div class="case-sector-tag" data-i18n="mekong_tag">Сценарий · Сельское хозяйство</div>
+            <h3 data-i18n="mekong_title">Дельта Меконга 5.0: агротех против изменения климата</h3>
+            <p data-i18n="mekong_desc">Дельта Меконга — «рисовая чаша» страны — страдает от засоления почв и подъёма уровня моря. В нашем сценарии поля покрывает сеть солнечных IoT-датчиков, дроны вносят удобрения точечно, а ИИ подсказывает фермеру, когда сеять и когда открывать шлюзы. Первый шаг уже сделан: госпрограмма «1 миллион гектаров высококачественного низкоэмиссионного риса» к 2030 году.</p>
+            <ul class="vn50-list">
+              <li data-i18n="mekong_li1">Солнечные IoT-датчики солёности и влажности в каждом поле</li>
+              <li data-i18n="mekong_li2">Дроны точного земледелия: меньше удобрений, воды и выбросов метана</li>
+              <li data-i18n="mekong_li3">ИИ-советник фермера на вьетнамском языке в смартфоне</li>
+              <li data-i18n="mekong_li4">Ветропарки побережья (как в Бакльеу) питают переработку урожая</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Flagships in 5.0 -->
+        <div class="vn50-flagships">
+          <div class="flagship-card">
+            <div class="flagship-name">VinFast <span>5.0</span></div>
+            <p data-i18n="flag_vf">Сборка электромобилей с коботами рядом с людьми, а не за решёткой; замкнутый цикл переработки батарей; цифровой паспорт каждой машины с углеродным следом.</p>
+          </div>
+          <div class="flagship-card">
+            <div class="flagship-name">Vinamilk <span>5.0</span></div>
+            <p data-i18n="flag_vm">«Зелёные» фермы и заводы на пути к Net Zero 2050: биогаз из навоза, солнечные крыши, перерабатываемая упаковка и прослеживаемость «от коровы до стакана» по QR-коду.</p>
+          </div>
+        </div>
+
+        <!-- Roadmap -->
+        <div class="vn50-roadmap">
+          <h3 class="roadmap-title" data-i18n="road_title">Дорожная карта: от целей к сценарию</h3>
+          <div class="roadmap-grid">
+            <div class="road-step">
+              <div class="road-year">2030</div>
+              <span class="road-tag official" data-i18n="tag_official">Официальная цель</span>
+              <p data-i18n="road_2030">30% цифровой экономики в ВВП, 50 000 инженеров микроэлектроники, 1 млн га низкоэмиссионного риса.</p>
+            </div>
+            <div class="road-step">
+              <div class="road-year">2035</div>
+              <span class="road-tag forecast" data-i18n="tag_forecast">Наш прогноз</span>
+              <p data-i18n="road_2035">Коботы на большинстве линий сборки электроники; первые заводы на 100% возобновляемой энергии в Бакнине и Хайфоне.</p>
+            </div>
+            <div class="road-step">
+              <div class="road-year">2045</div>
+              <span class="road-tag official" data-i18n="tag_official">Официальная цель</span>
+              <p data-i18n="road_2045">Страна с высоким доходом; цифровая экономика — 50% ВВП; собственные R&amp;D вместо сборки чужих технологий.</p>
+            </div>
+            <div class="road-step">
+              <div class="road-year">2050</div>
+              <span class="road-tag official" data-i18n="tag_official">Официальная цель</span>
+              <p data-i18n="road_2050">Нулевые нетто-выбросы (Net Zero). Индустрия 5.0 становится нормой, а не экспериментом.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="vn50-kz">
+          <strong data-i18n="vn50_kz_title">Что это значит для Казахстана</strong>
+          <p data-i18n="vn50_kz_desc">Казахстану не обязательно проходить весь путь 4.0 до конца: модульные пилоты на Allur и молочных заводах можно сразу проектировать по принципам 5.0 — коботы вместо полной роботизации, обучение людей и учёт углеродного следа для экспорта в ЕС.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. NATIONAL CONTEXT: POLICY VS. REAL DIGITAL GDP (SLIDE 3)
+         ==================================================================== -->
+    <section class="section" id="gdp">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker" data-i18n="gdp_kicker">Национальный макроконтекст</div>
+          <h2 class="section-title" data-i18n="gdp_title">Государственные цели против реального цифрового ВВП</h2>
+          <p class="section-subtitle" data-i18n="gdp_subtitle">
+            Решение № 749 (2020) и Резолюция № 57 (2024) стимулируют развёртывание 5G, налоговые каникулы и приток прямых иностранных инвестиций (FDI), однако малый и средний бизнес по-прежнему отстаёт от национальных чемпионов (VnEconomy, 2026).
+          </p>
+        </div>
+
+        <div class="gdp-grid">
+          <div class="gdp-chart-card">
+            <div class="chart-header-row">
+              <h3 data-i18n="gdp_chart_title">Доля цифровой экономики в ВВП Вьетнама (%)</h3>
+              <button class="vision-toggle" id="toggle2045Btn" type="button" data-i18n="gdp_toggle_2045">
+                + Показать горизонт 2045 (Рез. № 57)
+              </button>
+            </div>
+
+            <div class="bar-rows" id="gdpBars">
+              <div class="bar-row">
+                <div class="bar-label">
+                  <span data-i18n="gdp_row_1">2020 Факт</span>
+                  <small>Decision 749 Launch</small>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill actual" data-width="42.3" data-width-2045="25.4"></div>
+                </div>
+                <div class="bar-value">12.7%</div>
+              </div>
+
+              <div class="bar-row">
+                <div class="bar-label">
+                  <span data-i18n="gdp_row_2">2025 Факт</span>
+                  <small>VnEconomy, 2026</small>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill actual" data-width="46.7" data-width-2045="28.0"></div>
+                </div>
+                <div class="bar-value">14.0%</div>
+              </div>
+
+              <div class="bar-row">
+                <div class="bar-label">
+                  <span data-i18n="gdp_row_3">2025 Цель</span>
+                  <small>Decision 749 Target</small>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill target-mid" data-width="66.7" data-width-2045="40.0"></div>
+                </div>
+                <div class="bar-value">20.0%</div>
+              </div>
+
+              <div class="bar-row highlight-rust">
+                <div class="bar-label">
+                  <span data-i18n="gdp_row_4">2030 Цель</span>
+                  <small>Resolution 57 Mandate</small>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill target-high" data-width="100" data-width-2045="60.0"></div>
+                </div>
+                <div class="bar-value">30.0%</div>
+              </div>
+
+              <div class="bar-row highlight-rust hidden-row" id="row2045">
+                <div class="bar-label">
+                  <span data-i18n="gdp_row_5">2045 Видение</span>
+                  <small>Res. 57 Sovereign Tech</small>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill target-2045" data-width="100" data-width-2045="100"></div>
+                </div>
+                <div class="bar-value">50.0%</div>
+              </div>
+            </div>
+
+            <div class="gdp-gap-note">
+              <span data-i18n="gdp_gap_explain">Разрыв в 2025 году между планом (20%) и фактом (14%) показывает барьер цифровизации МСБ.</span>
+              <span class="gap-pill" data-i18n="gdp_gap_badge">РАЗРЫВ 2025: −6.0 п.п.</span>
+            </div>
+          </div>
+
+          <div class="policy-insight-stack">
+            <div class="insight-box dark">
+              <h4 data-i18n="gdp_ins_1_title">Феномен «двухскоростной экономики»</h4>
+              <p data-i18n="gdp_ins_1_desc">
+                Крупные холдинги (Vingroup, Vinamilk) и заводы глобальных корпораций работают по стандартам Индустрии 4.0, тогда как малые и средние предприятия (около 97% компаний страны) испытывают дефицит капитала и ИТ-интеграторов.
+              </p>
+            </div>
+
+            <div class="insight-box">
+              <h4 data-i18n="gdp_ins_2_title">Главный урок для Казахстана</h4>
+              <p data-i18n="gdp_ins_2_desc">
+                Государственные программы и налоговые стимулы создают инфраструктуру (5G, технопарки), но реальная окупаемость автоматизации зависит от масштаба сбыта и поэтапной модульной интеграции, а не от лозунгов.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. FLAGSHIP CASE STUDIES: VINFAST & VINAMILK (SLIDES 4-7)
+         ==================================================================== -->
+    <section class="section section-dark" id="cases">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker" data-i18n="cases_kicker">Полевые индустриальные кейсы</div>
+          <h2 class="section-title" data-i18n="cases_title">Флагманы автоматизации: VinFast и Vinamilk</h2>
+          <p class="section-subtitle" data-i18n="cases_subtitle">
+            Детальный разбор технологического стека, производственной архитектуры и ключевых операционных результатов каждого флагманского предприятия.
+          </p>
+        </div>
+
+        <div class="case-tabs" role="tablist">
+          <button class="case-tab-btn active" data-case-tab="vinfast" type="button">
+            <span>01 //</span>
+            <span data-i18n="tab_vinfast">VinFast Hai Phong (Автопром / EV)</span>
+          </button>
+          <button class="case-tab-btn" data-case-tab="vinamilk" type="button">
+            <span>02 //</span>
+            <span data-i18n="tab_vinamilk">Vinamilk Binh Duong (Молочная индустрия)</span>
+          </button>
+        </div>
+
+        <!-- CASE 1: VINFAST -->
+        <div class="case-panel active" id="case-vinfast">
+          <div class="case-hero-layout">
+            <div class="case-image-card">
+              <img src="assets/vinfast-factory.jpg" alt="Роботизированный сварочный цех умного завода VinFast в Хайфоне" />
+              <div class="case-image-badges">
+                <span class="img-chip">Cát Hải Island, Hải Phòng</span>
+                <span class="img-chip">335 ha Complex</span>
+                <span class="img-chip">ABB + Siemens Xcelerator</span>
+              </div>
+            </div>
+
+            <div class="case-specs-card">
+              <div>
+                <div class="case-sector-tag" data-i18n="vf_sector">КЕЙС 1: АВТОМОБИЛЕСТРОЕНИЕ И ЭЛЕКТРОМОБИЛИ</div>
+                <h3 class="case-name" data-i18n="vf_name">Умный завод VinFast в Хайфоне</h3>
+
+                <div class="spec-list">
+                  <div class="spec-row">
+                    <div class="spec-label" data-i18n="label_problem">Производственная задача</div>
+                    <div class="spec-text" data-i18n="vf_problem">Необходимость сверхбыстрого запуска серийного выпуска электромобилей (EV) со строгим соблюдением мировых стандартов пассивной и активной безопасности.</div>
+                  </div>
+                  <div class="spec-row">
+                    <div class="spec-label teal" data-i18n="vf_label_robotics">Робототехника</div>
+                    <div class="spec-text" data-i18n="vf_robotics">Свыше 1 200 промышленных роботов ABB выполняют полностью автоматизированную сварку и сборку кузовов (ABB, 2018).</div>
+                  </div>
+                  <div class="spec-row">
+                    <div class="spec-label teal" data-i18n="vf_label_digital">Цифровая интеграция</div>
+                    <div class="spec-text" data-i18n="vf_digital">Цифровые двойники (Digital Twins) от Siemens связывают R&amp;D-проектирование, виртуальную пусконаладку и физические конвейерные линии (MES/PLM).</div>
+                  </div>
+                  <div class="spec-row">
+                    <div class="spec-label teal" data-i18n="label_driver">Ключевой драйвер</div>
+                    <div class="spec-text" data-i18n="vf_driver">Масштабный частный капитал конгломерата Vingroup в сочетании с государственными налоговыми льготами экономической зоны Dinh Vu – Cat Hai.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="outcomes-grid">
+            <div class="outcome-stat">
+              <div class="outcome-val">1,200+</div>
+              <div class="outcome-desc" data-i18n="vf_out_1">Промышленных роботов ABB установлено в кузовном и сварочном цехах.</div>
+            </div>
+            <div class="outcome-stat">
+              <div class="outcome-val" data-i18n="vf_out_2_val">21 мес.</div>
+              <div class="outcome-desc" data-i18n="vf_out_2">Срок постройки завода с нуля (сентябрь 2017 — июнь 2019) за счёт цифровой симуляции Siemens.</div>
+            </div>
+            <div class="outcome-stat">
+              <div class="outcome-val" data-i18n="vf_out_3_val">335 га</div>
+              <div class="outcome-desc" data-i18n="vf_out_3">Площадь интегрированного смарт-комплекса полного цикла со сквозным управлением Siemens PLM/MES.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CASE 2: VINAMILK -->
+        <div class="case-panel" id="case-vinamilk">
+          <div class="case-hero-layout">
+            <div class="case-image-card">
+              <img src="assets/vinamilk-dairy.jpg" alt="Автоматизированные линии Tetra Pak и умный склад AS-RS на мега-заводе Vinamilk в Биньзыонге" />
+              <div class="case-image-badges">
+                <span class="img-chip">Mỹ Phước 2, Bình Dương</span>
+                <span class="img-chip">Tetra Pak Closed-Loop</span>
+                <span class="img-chip">WAMAS + AS-RS + LGV</span>
+              </div>
+            </div>
+
+            <div class="case-specs-card">
+              <div>
+                <div class="case-sector-tag" data-i18n="vm_sector">КЕЙС 2: ПИЩЕВАЯ И МОЛОЧНАЯ ПРОМЫШЛЕННОСТЬ</div>
+                <h3 class="case-name" data-i18n="vm_name">Мега-завод Vinamilk в провинции Биньзыонг</h3>
+
+                <div class="spec-list">
+                  <div class="spec-row">
+                    <div class="spec-label" data-i18n="label_problem">Производственная задача</div>
+                    <div class="spec-text" data-i18n="vm_problem">Стремительный рост внутреннего спроса на молочную продукцию в условиях тропического климата и жёстких санитарно-гигиенических норм.</div>
+                  </div>
+                  <div class="spec-row">
+                    <div class="spec-label teal" data-i18n="vm_label_lines">Замкнутые линии (Closed-Loop)</div>
+                    <div class="spec-text" data-i18n="vm_lines">Сквозная автоматизация Tetra Pak контролирует поток молока в герметичном контуре от приёмки сырья до асептической упаковки без контакта с человеком.</div>
+                  </div>
+                  <div class="spec-row">
+                    <div class="spec-label teal" data-i18n="vm_label_warehouse">Умный склад и логистика</div>
+                    <div class="spec-text" data-i18n="vm_warehouse">Интеграция ERP, складской системы WAMAS (SSI Schäfer), высотных автоматизированных стеллажей AS-RS и беспилотных тележек LGV (FTU, 2023).</div>
+                  </div>
+                  <div class="spec-row">
+                    <div class="spec-label teal" data-i18n="label_driver">Ключевой драйвер</div>
+                    <div class="spec-text" data-i18n="vm_driver">Огромная ёмкость внутреннего рынка Вьетнама (~100 млн потребителей) и долгосрочные технологические партнёрства с мировыми поставщиками.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="outcomes-grid">
+            <div class="outcome-stat">
+              <div class="outcome-val" data-i18n="vm_out_1_val">5 млн / день</div>
+              <div class="outcome-desc" data-i18n="vm_out_1">Упаковок молока ежедневно при 95% автоматизированного контроля процессов (Tetra Pak, n.d.).</div>
+            </div>
+            <div class="outcome-stat">
+              <div class="outcome-val" data-i18n="vm_out_2_val">400–800М л</div>
+              <div class="outcome-desc" data-i18n="vm_out_2">Годовая мощность в литрах и 100% прослеживаемость каждой партии от фермы до паллеты (Vinamilk, 2022).</div>
+            </div>
+            <div class="outcome-stat">
+              <div class="outcome-val" data-i18n="vm_out_3_val">95% Авто</div>
+              <div class="outcome-desc" data-i18n="vm_out_3">Управление потоками через централизованную SCADA/ERP и беспилотный флот LGV.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. KAZAKHSTAN BENCHMARKING & APPLICABILITY ANALYSIS (SLIDES 8-10)
+         ==================================================================== -->
+    <section class="section" id="kazakhstan">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker" data-i18n="kz_kicker">Бенчмаркинг для Казахстана</div>
+          <h2 class="section-title" data-i18n="kz_title">Применимость практик Вьетнама на предприятиях РК</h2>
+          <p class="section-subtitle" data-i18n="kz_subtitle">
+            Прямое копирование мега-фабрик приведёт к избыточным капитальным затратам из-за меньшей ёмкости внутреннего рынка Казахстана. Ниже — пофакторная матрица адаптации для двух сопоставимых секторов РК.
+          </p>
+        </div>
+
+        <div class="corridor-switch" role="tablist">
+          <button class="corridor-btn active" data-kz-tab="allur" type="button">
+            <div class="corridor-btn-top" data-i18n="kz_tab1_kicker">ТРЕК А • АВТОМОБИЛЕСТРОЕНИЕ</div>
+            <h3 data-i18n="kz_tab1_title">VinFast Robotics → Allur</h3>
+            <p data-i18n="kz_tab1_sub">Крупнейший автозавод РК: CKD-сварка, окраска и сборка Kia, Chevrolet, Jetour</p>
+          </button>
+
+          <button class="corridor-btn rust" data-kz-tab="dairy" type="button">
+            <div class="corridor-btn-top" data-i18n="kz_tab2_kicker">ТРЕК Б • МОЛОЧНАЯ ПРОМЫШЛЕННОСТЬ</div>
+            <h3 data-i18n="kz_tab2_title">Vinamilk Automation → Молочный сектор РК (FoodMaster и др.)</h3>
+            <p data-i18n="kz_tab2_sub">Крупная переработка молока, контроль холодовой цепи и снижение потерь сырья</p>
+          </button>
+        </div>
+
+        <!-- BENCHMARK 1: ALLUR -->
+        <div class="benchmark-panel active" id="kz-allur">
+          <div class="benchmark-layout">
+            <div class="kz-profile-card">
+              <div>
+                <div class="rq-tag" data-i18n="kz_allur_tag">Локальный аналог в Казахстане</div>
+                <h3 data-i18n="kz_allur_name">Allur</h3>
+
+                <div class="kz-match-list">
+                  <div class="kz-match-item">
+                    <strong data-i18n="kz_match_role_label">Соответствие VinFast</strong>
+                    <span data-i18n="kz_allur_match">Крупнейшее автомобилестроительное предприятие Казахстана, флагман отрасли.</span>
+                  </div>
+                  <div class="kz-match-item">
+                    <strong data-i18n="kz_process_label">Схожесть техпроцесса</strong>
+                    <span data-i18n="kz_allur_process">Мелкоузловая сборка полного цикла (CKD): сварка кузова, окраска и финальный монтаж.</span>
+                  </div>
+                  <div class="kz-match-item">
+                    <strong data-i18n="kz_base_label">Текущая цифровая база</strong>
+                    <span data-i18n="kz_allur_base">Уже эксплуатируется связка 1C / Siemens ERP более чем на 100 автоматизированных рабочих местах.</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="verdict-banner">
+                <strong data-i18n="verdict_label">Итоговый вердикт применимости</strong>
+                <p data-i18n="kz_allur_verdict">Применимо с адаптацией: модульные роботизированные сварочные ячейки вместо тотальной автоматизации всего завода.</p>
+              </div>
+            </div>
+
+            <div class="matrix-table-card">
+              <div class="matrix-row">
+                <div class="matrix-row-head">
+                  <span class="matrix-area" data-i18n="mat_op_need">1. Операционная потребность</span>
+                  <span class="score-pill score-high" data-i18n="score_high">ВЫСОКАЯ</span>
+                </div>
+                <p class="matrix-desc" data-i18n="allur_mat_1">Расширение линейки CKD-моделей (Kia, Chevrolet, Jetour) требует высокой скорости и стабильной геометрии сварного шва.</p>
+                <div class="readiness-meter"><div class="readiness-fill" style="width: 88%"></div></div>
+              </div>
+
+              <div class="matrix-row">
+                <div class="matrix-row-head">
+                  <span class="matrix-area" data-i18n="mat_tech_ready">2. Техническая готовность</span>
+                  <span class="score-pill score-med" data-i18n="score_medium">СРЕДНЯЯ</span>
+                </div>
+                <p class="matrix-desc" data-i18n="allur_mat_2">Контур Siemens / 1C ERP уже внедрён, но для полноценного цифрового двойника необходимы промышленные датчики и интеграция MES-уровня.</p>
+                <div class="readiness-meter"><div class="readiness-fill med" style="width: 60%"></div></div>
+              </div>
+
+              <div class="matrix-row">
+                <div class="matrix-row-head">
+                  <span class="matrix-area" data-i18n="mat_org_ready">3. Организационная готовность</span>
+                  <span class="score-pill score-med" data-i18n="score_capex">ИНВЕСТИЦИИ + КАДРЫ</span>
+                </div>
+                <p class="matrix-desc" data-i18n="allur_mat_3">Требуются целевые капитальные вложения и подготовка локальных инженеров-наладчиков для обслуживания робототехники на месте.</p>
+                <div class="readiness-meter"><div class="readiness-fill med" style="width: 54%"></div></div>
+              </div>
+
+              <div class="matrix-row">
+                <div class="matrix-row-head">
+                  <span class="matrix-area" data-i18n="mat_local_adapt">4. Локальная адаптация к рынку РК</span>
+                  <span class="score-pill score-adapt" data-i18n="score_modular">МОДУЛЬНЫЙ МАСШТАБ</span>
+                </div>
+                <p class="matrix-desc" data-i18n="allur_mat_4">Меньший объём внутреннего рынка по сравнению с глобальной программой VinFast делает точечные роботизированные ячейки экономически выгоднее парка из 1 200 роботов.</p>
+                <div class="readiness-meter"><div class="readiness-fill adapt" style="width: 78%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- BENCHMARK 2: DAIRY -->
+        <div class="benchmark-panel" id="kz-dairy">
+          <div class="benchmark-layout">
+            <div class="kz-profile-card">
+              <div>
+                <div class="rq-tag" data-i18n="kz_dairy_tag">Отраслевой сегмент в Казахстане</div>
+                <h3 data-i18n="kz_dairy_name">Крупный молочный сегмент РК (напр., FoodMaster)</h3>
+
+                <div class="kz-match-list">
+                  <div class="kz-match-item">
+                    <strong data-i18n="kz_match_role_label">Соответствие Vinamilk</strong>
+                    <span data-i18n="kz_dairy_match">Крупнотоннажная переработка молока, фасовка и дистрибуция в непрерывной холодовой цепи.</span>
+                  </div>
+                  <div class="kz-match-item">
+                    <strong data-i18n="kz_need_label">Схожесть вызовов</strong>
+                    <span data-i18n="kz_dairy_process">Жёсткие требования к санитарной гигиене, прослеживаемости партий и снижению потерь от порчи продукции.</span>
+                  </div>
+                  <div class="kz-match-item">
+                    <strong data-i18n="kz_base_label">Текущая цифровая база</strong>
+                    <span data-i18n="kz_dairy_base">Современные автоматизированные линии розлива и асептической упаковки в связке с региональными складами холодовой цепи.</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="verdict-banner">
+                <strong data-i18n="verdict_label">Итоговый вердикт применимости</strong>
+                <p data-i18n="kz_dairy_verdict">Применимо с адаптацией: приоритет IIoT-датчикам качества и цифровой WMS перед строительством дорогих роботизированных складов AS-RS.</p>
+              </div>
+            </div>
+
+            <div class="matrix-table-card">
+              <div class="matrix-row">
+                <div class="matrix-row-head">
+                  <span class="matrix-area" data-i18n="mat_op_need">1. Операционная потребность</span>
+                  <span class="score-pill score-high" data-i18n="score_high">ВЫСОКАЯ</span>
+                </div>
+                <p class="matrix-desc" data-i18n="dairy_mat_1">Острая потребность в автоматическом контроле микробиологической гигиены и непрерывном мониторинге температуры холодовой цепи на больших расстояниях РК.</p>
+                <div class="readiness-meter"><div class="readiness-fill" style="width: 90%"></div></div>
+              </div>
+
+              <div class="matrix-row">
+                <div class="matrix-row-head">
+                  <span class="matrix-area" data-i18n="mat_tech_ready">2. Техническая готовность</span>
+                  <span class="score-pill score-med" data-i18n="score_partial">ЧАСТИЧНАЯ</span>
+                </div>
+                <p class="matrix-desc" data-i18n="dairy_mat_2">Современные упаковочные линии (включая Tetra Pak) на крупных заводах РК уже работают, но высотные склады-автоматы AS-RS остаются редкостью.</p>
+                <div class="readiness-meter"><div class="readiness-fill med" style="width: 64%"></div></div>
+              </div>
+
+              <div class="matrix-row">
+                <div class="matrix-row-head">
+                  <span class="matrix-area" data-i18n="mat_org_ready">3. Организационная готовность</span>
+                  <span class="score-pill score-adapt" data-i18n="score_cost_barrier">БАРЬЕР CAPEX</span>
+                </div>
+                <p class="matrix-desc" data-i18n="dairy_mat_3">Высокая стартовая стоимость бесшовной интеграции ERP и промышленной WMS сдерживает одномоментную модернизацию складов.</p>
+                <div class="readiness-meter"><div class="readiness-fill adapt" style="width: 48%"></div></div>
+              </div>
+
+              <div class="matrix-row">
+                <div class="matrix-row-head">
+                  <span class="matrix-area" data-i18n="mat_local_adapt">4. Локальная адаптация к рынку РК</span>
+                  <span class="score-pill score-adapt" data-i18n="score_phased">ПОЭТАПНЫЙ ROI</span>
+                </div>
+                <p class="matrix-desc" data-i18n="dairy_mat_4">Меньшая плотность населения (~20 млн в РК против ~100 млн во Вьетнаме) удлиняет окупаемость мега-завода — выгоднее начинать с IIoT и цифровой WMS.</p>
+                <div class="readiness-meter"><div class="readiness-fill adapt" style="width: 76%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7. INTERACTIVE PILOT SIMULATOR & REALISTIC FIRST STEPS (SLIDE 11)
+         ==================================================================== -->
+    <section class="section section-alt" id="simulator">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker" data-i18n="sim_kicker">Выводы, KPI и интерактивная модель</div>
+          <h2 class="section-title" data-i18n="sim_title">Симулятор реалистичного пилота Индустрии 4.0 в Казахстане</h2>
+          <p class="section-subtitle" data-i18n="sim_subtitle">
+            Протестируйте два сценария: рекомендованный в исследовании модульный пилот и попытку прямого копирования вьетнамского мега-масштаба. Оцените архитектуру, риски CAPEX и целевые KPI.
+          </p>
+        </div>
+
+        <div class="simulator-shell">
+          <div class="sim-controls">
+            <div class="sim-group">
+              <label data-i18n="sim_lbl_sector">1. Выберите отрасль Казахстана</label>
+              <div class="sim-choice-row">
+                <button class="sim-choice active" data-sim-sector="allur" type="button" data-i18n="sim_btn_allur">
+                  Allur (Автопром)
+                </button>
+                <button class="sim-choice" data-sim-sector="dairy" type="button" data-i18n="sim_btn_dairy">
+                  Молочный завод РК
+                </button>
+              </div>
+            </div>
+
+            <div class="sim-group">
+              <label data-i18n="sim_lbl_strategy">2. Стратегия внедрения технологий</label>
+              <div class="sim-choice-row">
+                <button class="sim-choice active" data-sim-mode="pilot" type="button" data-i18n="sim_btn_pilot">
+                  Модульный пилот (Шаг 1)
+                </button>
+                <button class="sim-choice" data-sim-mode="mega" type="button" data-i18n="sim_btn_mega">
+                  Полный масштаб VN
+                </button>
+              </div>
+            </div>
+
+            <div class="sim-group">
+              <div class="sim-slider-header">
+                <label for="volumeSlider" style="margin-bottom:0" data-i18n="sim_lbl_volume">3. Годовой объём выпуска завода</label>
+                <span class="sim-slider-val" id="volumeReadout">90 000 ед./год</span>
+              </div>
+              <input type="range" id="volumeSlider" min="1" max="3" step="1" value="2" />
+            </div>
+          </div>
+
+          <div class="sim-output" id="simOutput" aria-live="polite">
+            <!-- Dynamically updated by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         8. ACADEMIC REFERENCES & PRIMARY SOURCES
+         ==================================================================== -->
+    <section class="section" id="sources">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker" data-i18n="src_kicker">Источниковая база</div>
+          <h2 class="section-title" data-i18n="src_title">Ключевые нормативные акты, исследования и отчёты</h2>
+        </div>
+
+        <div class="sources-grid">
+          <div class="source-card">
+            <div class="source-type" data-i18n="src_cat_policy">Государственная политика Вьетнама</div>
+            <h4>Decision 749/QD-TTg (2020) &amp; Resolution 57-NQ/TW (2024)</h4>
+            <p data-i18n="src_2_desc">Национальная программа цифровой трансформации до 2025/2030 гг. и новейшая резолюция о прорыве в R&amp;D, ИИ, 5G и технологическом суверенитете.</p>
+          </div>
+
+          <div class="source-card">
+            <div class="source-type" data-i18n="src_cat_macro">Макроэкономическая аналитика</div>
+            <h4>VnEconomy (2026) — Digital GDP Assessment</h4>
+            <p data-i18n="src_3_desc">Оценка фактической доли цифровой экономики (12.7% в 2020 г. → 14.0% в 2025 г. при цели 20%) и анализ отставания сектора МСБ.</p>
+          </div>
+
+          <div class="source-card">
+            <div class="source-type" data-i18n="src_cat_vendor">Индустриальный кейс • Автопром</div>
+            <h4>ABB (2018) &amp; Siemens Digital Industries</h4>
+            <p data-i18n="src_4_desc">Документация поставки 1 200+ сварочных роботов ABB и развёртывания цифрового двойника сборочного комплекса VinFast Hai Phong за 21 месяц.</p>
+          </div>
+
+          <div class="source-card">
+            <div class="source-type" data-i18n="src_cat_academic">Университетские и отраслевые работы</div>
+            <h4>Foreign Trade University (FTU, 2023) &amp; Vinamilk (2022)</h4>
+            <p data-i18n="src_5_desc">Исследование архитектуры умного склада Vinamilk (ERP, WAMAS, высотные стеллажи AS-RS, LGV) и годовой мощности 400–800 млн литров.</p>
+          </div>
+
+          <div class="source-card">
+            <div class="source-type" data-i18n="src_cat_vendor">Индустриальный кейс • Пищепром</div>
+            <h4>Tetra Pak (n.d.) &amp; Allur / Kazakhstan Benchmarks</h4>
+            <p data-i18n="src_6_desc">Технические параметры замкнутых линий (5 млн упаковок/сутки, 95% автоматизации) и сопоставление с базой 1C/Siemens ERP на заводе Allur.</p>
+          </div>
+
+          <div class="source-card">
+            <div class="source-type" data-i18n="src_cat_history">История промышленных революций</div>
+            <h4>Schwab K. (2016) &amp; Kagermann H. et al. / acatech (2013)</h4>
+            <p data-i18n="src_7_desc">«Четвёртая промышленная революция» (ВЭФ) и рекомендации по внедрению Industrie 4.0 — периодизация эпох 1.0–4.0.</p>
+          </div>
+
+          <div class="source-card">
+            <div class="source-type" data-i18n="src_cat_future">Концепция 5.0</div>
+            <h4>European Commission (2021) &amp; Japan Cabinet Office (2016)</h4>
+            <p data-i18n="src_8_desc">«Industry 5.0: Towards a sustainable, human-centric and resilient European industry» и японская концепция «Society 5.0».</p>
+          </div>
+
+          <div class="source-card">
+            <div class="source-type" data-i18n="src_cat_vn_future">Будущие цели Вьетнама</div>
+            <h4>COP26 Net Zero 2050 · Semiconductor Programme (2024) · 1M ha Rice (2023)</h4>
+            <p data-i18n="src_9_desc">Официальные ориентиры, на которых построен наш сценарий «Вьетнам 5.0»: нулевые выбросы, 50 000 инженеров микроэлектроники, низкоэмиссионный рис.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-title" data-i18n="footer_title">Industry 4.0 in Vietnam • Cases: VinFast &amp; Vinamilk • Applicability to Kazakhstan</div>
+        <div data-i18n="footer_author">Автор исследования: Максимов Шакарим (Maximov Shakarim) • Группа ST-2402</div>
+        <div class="footer-thanks" data-i18n="footer_thanks">Thank you for your attention to this matter! • Спасибо за внимание!</div>
+      </div>
+      <div>
+        <a href="#top" class="btn-secondary" data-i18n="footer_top">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       DEFENSE CHEAT-SHEET MODAL (ШПАРГАЛКА ДЛЯ ЗАЩИТЫ)
+       ====================================================================== -->
+  <div class="modal-backdrop" id="defenseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="closeDefenseModal" type="button" aria-label="Close">×</button>
+      <div class="section-kicker" data-i18n="modal_kicker">Краткий гид докладчика • ST-2402</div>
+      <h3 class="spotlight-title" id="modalTitle" data-i18n="modal_title">Ключевые тезисы для ответов на вопросы комиссии</h3>
+      <div class="qa-list" id="modalQaList">
+        <!-- Populated dynamically by app.js -->
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
