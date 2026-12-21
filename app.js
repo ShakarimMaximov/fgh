@@ -499,7 +499,7 @@
   const eras = [
     {
       num: '1.0',
-      img: 'assets/era-1.jpg',
+      img: 'era-1.jpg',
       ru: {
         years: '1760–1840',
         label: 'Механизация',
@@ -541,7 +541,7 @@
     },
     {
       num: '2.0',
-      img: 'assets/era-2.jpg',
+      img: 'era-2.jpg',
       ru: {
         years: '1870–1914',
         label: 'Электрификация и конвейер',
@@ -583,7 +583,7 @@
     },
     {
       num: '3.0',
-      img: 'assets/era-3.jpg',
+      img: 'era-3.jpg',
       ru: {
         years: '1969–2000-е',
         label: 'Автоматизация и электроника',
@@ -625,7 +625,7 @@
     },
     {
       num: '4.0',
-      img: 'assets/era-4.jpg',
+      img: 'era-4.jpg',
       ru: {
         years: '2010-е — сегодня',
         label: 'Киберфизические системы',
